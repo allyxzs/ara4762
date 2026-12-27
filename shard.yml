@@ -1,0 +1,10 @@
+name: ara4762
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Theatre Comedy Chronicler — theatre comedy chronicler with timeline, milestones, notes and retrospective (ARA 4762, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4762:
+    main: src/main.cr
